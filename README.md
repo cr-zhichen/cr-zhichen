@@ -1,50 +1,35 @@
 # Hey, I'm Zhang Chengrui! 👋
 
-<img src="https://github-readme-stats.vercel.app/api?username=cr-zhichen&show_icons=true" alt="My GitHub Stats" height="100px" align="right" width=""/>
+<img src="https://github-readme-stats.vercel.app/api?username=cr-zhichen&show_icons=true" alt="My GitHub Stats" height="115px" align="right" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=cr-zhichen&color=lightgrey&style=flat-square)
-[![Blog Badge](https://img.shields.io/badge/Blog-ccrui.cn-orange?style=flat-square)](https://blog.ccrui.cn/)
 [![HomePage Badge](https://img.shields.io/badge/HomePage-i.ccrui.cn-blue?style=flat-square)](https://i.ccrui.cn/)
-[![Email Badge](https://img.shields.io/badge/Email-ccrui@ccrui.cn-Green?style=flat-square&logo=Gmail&logoColor=white&link=mailto:zg.chengrui@foxmail.com)](mailto:ccrui@ccrui.cn)
+[![Email Badge](https://img.shields.io/badge/Email-zgccrui@outlook.com-green?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:zgccrui@outlook.com)
 
-Unity Developer · Full-stack Developer · AI & Emerging Tech Enthusiast
+*吾生也有涯，而知也无涯 ——《庄子·养生主》*
 
-## 📌 Quick Facts:
+Full-stack Developer · AI Product Builder · Curious Mind
 
-- 🌏 **Location:** China
-- 🏢 **Currently in:** HangZhou
-- 💼 **Position:** Full-stack Developer
+<br clear="right" />
 
-## 🛠️ Tech Stack
+## 📌 Quick Facts
 
-* **Unity** — C# game development and engine systems
-* **.NET** — Designed, built, and deployed backend APIs and services
-* **React** — Building modern, responsive interfaces
-* **Node.js** — Actively learning server-side JavaScript
+- 🌏 **Based in:** Hangzhou, China
+- 🧭 **Path:** Started with Unity & VR, grew into full-stack engineering, and now focused on AI products & Agent tools
 
-## 💼 Experience
+## 🛠️ Tech & Tools
 
-* 🔹 **Unity Developer**
+- **AI & Agents** — MCP, Skills, RAG, context & memory systems, model evaluation
+- **Frontend** — TypeScript, React, Next.js
+- **Backend & Infra** — Go, .NET, Python, PostgreSQL, Redis, Docker
+- **Earlier Roots** — Unity, C#, real-time 3D & VR interaction
 
-  * Architected and developed interactive 2D/3D games and simulations
-  * Optimized performance, implemented gameplay mechanics, and collaborated on UI/UX
+## 🧠 Thoughts & Interests
 
-* 🔹 **Backend Developer (.NET)**
-
-  * Designed and deployed RESTful APIs with .NET Core and SQL databases
-  * Managed production deployments and integrated with CI/CD workflows
-
-* 🔹 **Front-end Developer (React)**
-
-  * Building and maintaining responsive web applications using React
-  * Integrating RESTful services and ensuring seamless user experiences
-
-## 🎯 Interests & Hobbies
-
-* 🎧 **Podcasts:** Dev-focused technical shows and conversational interviews
-* 🤖 **AI & Emerging Tech:** Exploring machine learning, new frameworks, and tools
-* 📷 **Photography:** Capturing everyday moments through my lens
-* 📖 **Sci-Fi Reading:** Occasional dive into science fiction worlds
+- 🌌 **Tech & Cosmos:** Curious about how things work across scales — from neural networks and silicon to the universe.
+- 📖 **Philosophy & Psychology:** Drawn to Zhuangzi, Pascal, and Adlerian psychology — reflecting on limits, autonomy, and how we live with uncertainty.
+- 🖨️ **Making Tangible Things:** Outside of code, I enjoy 3D printing and iterating on small physical designs until the fit feels right.
+- 📷 **Slow Moments:** Sci-fi stories, thoughtful podcasts, and capturing everyday scenes through a camera.
 
 ## 🎨 GitHub Contribution Streak
 
